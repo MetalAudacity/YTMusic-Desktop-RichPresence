@@ -1,0 +1,1 @@
+# YTMusic-Desktop-RichPresence-Documents
