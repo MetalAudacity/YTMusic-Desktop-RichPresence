@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Privacy Policy for YTMusic Desktop RichPresence.">
+  <title>Privacy Policy - YTMusic Desktop RichPresence</title>
+  <style>
+    :root { color-scheme: light; font: 16px/1.65 system-ui, sans-serif; color: #202124; background: #f7f8fa; }
+    body { max-width: 820px; margin: 0 auto; padding: 48px 22px; }
+    main { padding: 34px; border: 1px solid #e2e5e9; border-radius: 14px; background: #fff; }
+    h1, h2 { line-height: 1.25; }
+    h1 { margin-top: 0; }
+    h2 { margin-top: 30px; font-size: 1.2rem; }
+    .updated, footer { color: #5f6368; font-size: .9rem; }
+    a { color: #b42345; }
+    @media (max-width: 560px) { body { padding: 18px 12px; } main { padding: 24px 18px; } }
+  </style>
+</head>
+<body>
+<main>
+  <h1>Privacy Policy</h1>
+  <p class="updated">For YTMusic Desktop RichPresence<br>Effective date: December 26, 2026</p>
+
+  <p>This policy describes the data handling of the YTMusic Desktop RichPresence feature in YT Music Desktop. It does not replace the privacy policies of Discord, Google, YouTube, or other services you use.</p>
+
+  <h2>Information used by Rich Presence</h2>
+  <p>When you enable Rich Presence, the application reads the current track title and artist, whether playback is playing or paused, and playback timing from the YouTube Music player running in the application. It uses this information to prepare the activity shown in Discord. The local Discord connection also includes the Discord Application ID configured in the <code>YTMD_DISCORD_APPLICATION_ID</code> environment variable and the desktop process ID required by Discord's local Rich Presence protocol.</p>
+
+  <h2>Where the information goes</h2>
+  <p>The application sends Rich Presence updates to the Discord desktop client through a local inter-process connection on your computer. It does not send this Rich Presence data to a server operated by the project maintainer. Discord receives and displays the activity according to its own systems and your Discord privacy settings; people who are allowed to see your activity may see the track title, artist, and playback status.</p>
+  <p>The Rich Presence feature does not include analytics or telemetry to the project maintainer. The project maintainer does not receive the track information through this feature.</p>
+
+  <h2>Storage and retention</h2>
+  <p>The Rich Presence feature keeps the current track information in application memory while it is needed to update Discord. It does not create a separate server-side Rich Presence history. Disabling Rich Presence disconnects the local Discord connection and stops further updates. Discord may retain or process activity information under its own policies.</p>
+  <p>YT Music Desktop has other features outside this Rich Presence exchange. The broader application may store settings and listening history locally under <code>%LOCALAPPDATA%\YTMusicDesktop</code>, keep its YouTube Music browser profile there, and store Last.fm credentials in Windows Credential Manager. If you separately enable Last.fm scrobbling, track information is sent to Last.fm. YouTube/Google and Last.fm process information under their own privacy policies.</p>
+
+  <h2>Your choices</h2>
+  <p>Rich Presence is optional. Turn it off in the application's Integrations settings or exit the application to stop sending new activity updates. You can also control who can see your activity through Discord's privacy settings. The application reads <code>YTMD_DISCORD_APPLICATION_ID</code> at startup; the ID is used to identify the Rich Presence application to Discord and is not a password.</p>
+
+  <h2>Security and contact</h2>
+  <p>The Rich Presence connection is local to your computer. No method of software or data transmission is completely secure, and the project maintainer cannot control the security practices of third-party services. For questions or privacy requests, contact <strong>[insert a contact email before publishing]</strong>.</p>
+
+  <h2>Policy changes</h2>
+  <p>This policy may be updated as the application changes. The effective date above identifies the current version.</p>
+
+  <footer>
+    <p><a href="terms.html">Terms of Service</a></p>
+    <p>YTMusic Desktop RichPresence is an independent project and is not affiliated with Discord, Google, or YouTube.</p>
+  </footer>
+</main>
+</body>
+</html>
